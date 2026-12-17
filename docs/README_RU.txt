@@ -1,4 +1,8 @@
 ﻿APEIRON Global Mute Overlay
+
+Теперь это приложение входит в APEIRON Voice. Закройте старую версию через трей перед запуском Voice.
+https://github.com/iamtheapeiron-web/apeiron-voice
+
 v0.1.0-beta.5 | RU | Windows 10 / 11, 64-разрядная система
 
 Русская сборка. Также доступен отдельный английский архив с EN в названии.
