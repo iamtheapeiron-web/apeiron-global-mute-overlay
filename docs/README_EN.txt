@@ -1,4 +1,8 @@
 ﻿APEIRON Global Mute Overlay
+
+This app is now part of APEIRON Voice. Exit the old tray app before starting Voice.
+https://github.com/iamtheapeiron-web/apeiron-voice
+
 v0.1.0-beta.5 | EN | Windows 10 / 11, 64-bit
 
 English build. A separate Russian archive has RU in its filename.
